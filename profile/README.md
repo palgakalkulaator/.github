@@ -1,27 +1,5 @@
-# 🧮 Palgakalkulaator
+<a href="https://www.palgakalkulaator.ee"><img src="images/banner.png" alt="Palgakalkulaator: tasuta palgakalkulaator ja palgaarvestuse tarkvara Eesti ettevõtetele" width="100%"></a>
 
-[palgakalkulaator.ee](https://www.palgakalkulaator.ee)
+**Tasuta palgakalkulaator ja palgaarvestuse tarkvara Eesti ettevõtetele.** Arvuta netopalk, brutopalk ja tööandja kulu tasuta, või tee kogu kuu palgaarvestus koos TSD deklaratsiooniga 5 minutiga.
 
-Palgakalkulaator aitab arvestada netopalga, brutopalga, tööandja kulu, maksud ja luua töötajale palgalehe.
-
-![Palgakalkulaator](https://www.palgakalkulaator.ee/taxes.svg)
-
-## Võimalused
-
-- Arvutuse aluseks oleva summa liigi valik (tööandja kulu, brotopalk, netopalk)
-- Sotsiaalmaksu minimaalse kuumäära arvestamine
-- Maksuvaba tulu arvestamine (muudetav)
-- Tööandja töötuskindlustusmakse
-- Töötaja töötuskindlustusmakse
-- Kogumispensioniga liitumise arvestus
-- Palgateatise koostamine (pdf formaadis)
-
-## Tarkvararaamistikud
-- [Vercel](https://vercel.com/) paigaldus
-- [Next.js](https://nextjs.org/) (React.js) raamistik
-- [Tailwind](https://tailwindcss.com/) CSS raamistik
-- [Lingui.js](https://lingui.dev/) tõlgeteks
-- [Math.js](https://mathjs.org/)
-- [Sentry](https://sentry.io/) vigade monitoorimiseks
-- [Cypress](https://www.cypress.io/) automaattestid
-- [React PDF](https://react-pdf.org/) palgalehe genereerimiseks
+[Palgakalkulaator](https://www.palgakalkulaator.ee) · [Palgaarvestus](https://www.palgakalkulaator.ee/palgaarvestus/lahendus) · [Kasutusjuhend](https://tugi.palgakalkulaator.ee) · [MCP server](https://www.palgakalkulaator.ee/mcp-server) · [English](https://www.palgakalkulaator.ee/en)
